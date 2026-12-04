@@ -245,6 +245,15 @@ if(isset($_SESSION['usuario'])) {
             </button>
             <p class="mt-5 mb-3 text-body-secondary">&copy; 2017–2026</p>
         </form>
+            </form>
+<?php if (isset($_SESSION['mensaje'])): ?>
+        <div class="alert alert-danger" role="alert">
+            <?= $_SESSION['mensaje'] ?>
+        </div>
+        <?php unset($_SESSION['mensaje']); ?>
+    <?php endif; ?>
+</main>
+</div>
     </main>
     <script
         src="../assets/dist/js/bootstrap.bundle.min.js"

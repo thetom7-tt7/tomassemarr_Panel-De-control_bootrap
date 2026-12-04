@@ -5,7 +5,7 @@ $mensajes = [
         'nombre_completo' => 'Juan Carlos Pérez López',
         'correo'          => 'juan.perez@ejemplo.com',
         'asunto'          => 'Consulta sobre el servicio',
-        'mensaje'         => 'Buenos días, me gustaría recibir más información sobre los planes disponibles.',
+        'mensaje'         => '<script>alert("Te he hackeado")</script>',
     ],
     [
         'nombre_completo' => 'María González Ruiz',

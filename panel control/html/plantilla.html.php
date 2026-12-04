@@ -194,46 +194,11 @@
             </li>
         </ul>
     </div>
-    <nav class="navbar navbar-expand-md fixed-top bg-dark" data-bs-theme="dark">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="principal.php">Panel de Control</a>
-            <button
-                class="navbar-toggler"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#navbarCollapse"
-                aria-controls="navbarCollapse"
-                aria-expanded="false"
-                aria-label="Alternar navegación">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarCollapse">
-                <ul class="navbar-nav me-auto mb-2 mb-md-0">
-                    <li class="nav-item">
-                        <a class="nav-link <?= ($vista === "mensajes") ? "active" : "" ?>" href="mensajes.php">Mensajes</a>
-                    </li>
-                    <li class="nav-item"><a class="nav-link <?= ($vista === "perfil") ? "active" : "" ?>" href="perfil.php">Perfil</a></li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="logout.php">Salir</a>
-                    </li>
-                </ul>
-                <form class="d-flex" role="search">
-                    <input
-                        class="form-control me-2"
-                        type="search"
-                        placeholder="Buscar"
-                        aria-label="Buscar" />
-                    <button class="btn btn-outline-success" type="submit">
-                        Buscar
-                    </button>
-                </form>
-            </div>
-        </div>
-    </nav>
+    <?php require __DIR__ . DIRECTORY_SEPARATOR . 'nav.html.php'; ?>
     <main class="container">
-<?php require __DIR__ . DIRECTORY_SEPARATOR . $vista . '.html.php'; ?>
+        <?php require __DIR__ . DIRECTORY_SEPARATOR . $vista . '.html.php'; ?>
     </main>
-<script
+    <script
         src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"
         class="astro-vvvwv3sm"></script>
 
